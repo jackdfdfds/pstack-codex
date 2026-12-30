@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-migrate-callers-then-delete-legacy-apis · 迁移旧接口"
+  short_description: "替换内部接口时检查所有调用者，完成迁移并确认旧接口可移除"
+policy:
+  allow_implicit_invocation: false

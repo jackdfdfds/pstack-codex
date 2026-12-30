@@ -1,0 +1,5 @@
+interface:
+  display_name: "poteto-help · 使用帮助"
+  short_description: "根据当前任务推荐一个 pstack 技能，给出可直接复用的中文指令"
+policy:
+  allow_implicit_invocation: false

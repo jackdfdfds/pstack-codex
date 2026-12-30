@@ -1,0 +1,5 @@
+interface:
+  display_name: "ketchup-video · 视频进度简报"
+  short_description: "用现有截图和数据制作带字幕的简短进展视频，列明待决定事项"
+policy:
+  allow_implicit_invocation: false

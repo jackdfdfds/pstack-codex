@@ -1,0 +1,5 @@
+interface:
+  display_name: "teach · 分步讲解"
+  short_description: "结合源码、历史和实例，逐步解释机制、设计原因和关键取舍"
+policy:
+  allow_implicit_invocation: false

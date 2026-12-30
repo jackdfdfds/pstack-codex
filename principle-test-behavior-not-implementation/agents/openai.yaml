@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-test-behavior-not-implementation · 测试可观察行为"
+  short_description: "用用户能够观察到的结果验证行为，避免把测试绑在内部写法上"
+policy:
+  allow_implicit_invocation: false

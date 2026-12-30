@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-subtract-before-you-add · 先做减法"
+  short_description: "新增逻辑前先找出不再需要的路径与重复检查，缩小修改范围"
+policy:
+  allow_implicit_invocation: false

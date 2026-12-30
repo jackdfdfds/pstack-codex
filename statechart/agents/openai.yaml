@@ -1,0 +1,5 @@
+interface:
+  display_name: "statechart · 状态图与证明"
+  short_description: "用 TLA+ 或 Lean 4 检查系统性质，生成 Mermaid 图和反例路径"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "how · 代码如何运行"
+  short_description: "从入口沿真实调用链解释子系统怎样工作，并标出关键源码位置"
+policy:
+  allow_implicit_invocation: false

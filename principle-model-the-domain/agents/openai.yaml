@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-model-the-domain · 领域建模"
+  short_description: "把分散的分支与状态转换收拢到能表达业务约束的数据结构里"
+policy:
+  allow_implicit_invocation: false

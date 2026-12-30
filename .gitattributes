@@ -1,0 +1,3 @@
+# Preserve the installed bundle byte-for-byte across Git clients.
+* -text
+statechart/scripts/statechart text eol=lf

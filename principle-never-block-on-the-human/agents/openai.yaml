@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-never-block-on-the-human · 自主推进"
+  short_description: "在授权范围内自主完成可逆的实施选择，保留重要决定给用户"
+policy:
+  allow_implicit_invocation: false

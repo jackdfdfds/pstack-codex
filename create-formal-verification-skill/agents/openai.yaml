@@ -1,0 +1,5 @@
+interface:
+  display_name: "create-formal-verification-skill · 创建形式化验证"
+  short_description: "为并发、重试或状态机中的关键性质设计可复查的形式化验证技能"
+policy:
+  allow_implicit_invocation: false

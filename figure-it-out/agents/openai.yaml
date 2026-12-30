@@ -1,0 +1,5 @@
+interface:
+  display_name: "figure-it-out · 定制工作流程"
+  short_description: "为现有流程未覆盖的复杂任务制定验收条件，逐步执行并记录依据"
+policy:
+  allow_implicit_invocation: false

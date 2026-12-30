@@ -1,0 +1,5 @@
+interface:
+  display_name: "maintain-verification-skill · 维护验证技能"
+  short_description: "对照源码与实际操作更新项目验证流程，区分文档偏差和产品问题"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-make-operations-idempotent · 保证幂等"
+  short_description: "让操作在中断、重试和部分成功之后，仍能得到相同的最终状态"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-fix-root-causes · 修复根因"
+  short_description: "从故障表现追溯第一次出错的位置，验证根因再确定修复范围"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "correct · 防止重复出错"
+  short_description: "从过去反复出现的错误设计自动检查，验证旧错误会被挡住"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "bro · 讲得直白些"
+  short_description: "用更少的术语和更短的句子重新解释上一条回复，保留原意"
+policy:
+  allow_implicit_invocation: false

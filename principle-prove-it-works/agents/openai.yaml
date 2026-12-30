@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-prove-it-works · 实物验收"
+  short_description: "在交付前操作真实产物并校验实际输出，记录可重跑的验证依据"
+policy:
+  allow_implicit_invocation: false

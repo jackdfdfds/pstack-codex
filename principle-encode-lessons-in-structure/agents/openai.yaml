@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-encode-lessons-in-structure · 固化经验"
+  short_description: "将反复提醒的要求落实到类型、架构、静态检查或测试中"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-outcome-oriented-execution · 按结果推进"
+  short_description: "将分阶段迁移对准最终架构，避免为过渡状态引入持久负担"
+policy:
+  allow_implicit_invocation: false

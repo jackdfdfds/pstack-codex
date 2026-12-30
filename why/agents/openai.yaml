@@ -1,0 +1,5 @@
+interface:
+  display_name: "why · 追溯设计原因"
+  short_description: "从提交和讨论还原当时的设计原因，区分直接记录和后续推断"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-redesign-from-first-principles · 重新审视设计"
+  short_description: "pstack · 从新需求一开始就存在的角度审查结构，避免堆积补丁"
+policy:
+  allow_implicit_invocation: false

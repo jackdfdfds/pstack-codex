@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-boundary-discipline · 边界校验"
+  short_description: "在系统边界验证外部输入，让内部逻辑使用已校验的数据"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "show-me-your-work · 决策记录"
+  short_description: "给长任务维护带时间、决策、理由、证据和结果的可复核记录"
+policy:
+  allow_implicit_invocation: false

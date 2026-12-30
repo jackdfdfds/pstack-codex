@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-minimize-reader-load · 降低阅读负担"
+  short_description: "检查调用层数、隐含状态和单次包装，降低理解代码的成本"
+policy:
+  allow_implicit_invocation: false

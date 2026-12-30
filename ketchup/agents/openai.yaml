@@ -1,0 +1,5 @@
+interface:
+  display_name: "ketchup · 进展摘要"
+  short_description: "汇总本轮对话里的进展、证据和需要用户决定的事项，只读检查"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-guard-the-context-window · 控制上下文"
+  short_description: "pstack · 分批处理大量输入，保留关键证据的位置和必要的结论"
+policy:
+  allow_implicit_invocation: false

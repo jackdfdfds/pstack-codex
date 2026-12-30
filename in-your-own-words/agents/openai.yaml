@@ -1,0 +1,5 @@
+interface:
+  display_name: "in-your-own-words · 复述需求"
+  short_description: "用自己的话说清用户要达到的目标和真正要解决的问题，先校准理解"
+policy:
+  allow_implicit_invocation: false

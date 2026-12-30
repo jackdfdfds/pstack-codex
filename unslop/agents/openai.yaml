@@ -1,0 +1,5 @@
+interface:
+  display_name: "unslop · 精简文风"
+  short_description: "保留事实和作者原意，删去套话与空泛修饰，改写成自然的表达"
+policy:
+  allow_implicit_invocation: false

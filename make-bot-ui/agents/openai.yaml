@@ -1,0 +1,5 @@
+interface:
+  display_name: "make-bot-ui · 机器人控制页面"
+  short_description: "为已获授权的 Webhook 设计带服务端转发的操作页面，先用本地模拟验证"
+policy:
+  allow_implicit_invocation: false

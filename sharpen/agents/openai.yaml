@@ -1,0 +1,5 @@
+interface:
+  display_name: "sharpen · 深化提示词"
+  short_description: "用专家方法、原始材料与独立验收标准改写提示词，保持任务范围"
+policy:
+  allow_implicit_invocation: false

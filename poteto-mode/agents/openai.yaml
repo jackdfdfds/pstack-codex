@@ -1,0 +1,5 @@
+interface:
+  display_name: "poteto-mode · 土豆姐模式"
+  short_description: "按任务选择工作流程，先明确目标和验收条件，交付时展示实测证据"
+policy:
+  allow_implicit_invocation: false

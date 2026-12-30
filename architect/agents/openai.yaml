@@ -1,0 +1,5 @@
+interface:
+  display_name: "architect · 架构设计"
+  short_description: "从调用方出发，比较接口与数据结构，确定状态归属和模块边界"
+policy:
+  allow_implicit_invocation: false

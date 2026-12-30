@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-foundational-thinking · 先定数据结构"
+  short_description: "在写逻辑前梳理数据结构、构建顺序和并发参与方的共享状态"
+policy:
+  allow_implicit_invocation: false

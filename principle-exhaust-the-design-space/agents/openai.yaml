@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-exhaust-the-design-space · 比较设计选择"
+  short_description: "面对没有先例的设计问题，用不同原型对比关键取舍再选择"
+policy:
+  allow_implicit_invocation: false

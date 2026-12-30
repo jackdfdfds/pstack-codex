@@ -1,0 +1,5 @@
+interface:
+  display_name: "swarm · 并行分工"
+  short_description: "拆分互不冲突的工作，分配给可用的智能体并汇总验证结果和遗漏"
+policy:
+  allow_implicit_invocation: false

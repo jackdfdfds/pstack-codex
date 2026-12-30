@@ -1,0 +1,5 @@
+interface:
+  display_name: "automate-me · 个人工作习惯"
+  short_description: "从你确认过的工作习惯里提取重复决策，生成个人 Codex 模式"
+policy:
+  allow_implicit_invocation: false

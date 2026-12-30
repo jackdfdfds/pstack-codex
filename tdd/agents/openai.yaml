@@ -1,0 +1,5 @@
+interface:
+  display_name: "tdd · 测试驱动修复"
+  short_description: "先让回归测试重现用户看到的错误，修复后用相同条件重新验证"
+policy:
+  allow_implicit_invocation: false

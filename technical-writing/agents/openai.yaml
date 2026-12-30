@@ -1,0 +1,5 @@
+interface:
+  display_name: "technical-writing · 技术文档"
+  short_description: "按照读者要完成的任务撰写教程、操作指南、参考文档或设计说明"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-sequence-verifiable-units · 拆分可验收步骤"
+  short_description: "将批量修改和迁移拆成能够独立验证的步骤，按依赖顺序推进"
+policy:
+  allow_implicit_invocation: false

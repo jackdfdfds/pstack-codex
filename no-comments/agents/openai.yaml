@@ -1,0 +1,5 @@
+interface:
+  display_name: "no-comments · 注释审查"
+  short_description: "检查改动中的冗余注释、临时绕行和规则豁免，保留必要的约束说明"
+policy:
+  allow_implicit_invocation: false

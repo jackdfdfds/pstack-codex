@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-laziness-protocol · 最小充分改动"
+  short_description: "优先减少冗余代码，用能完整解决问题的最小改动限制复杂度"
+policy:
+  allow_implicit_invocation: false

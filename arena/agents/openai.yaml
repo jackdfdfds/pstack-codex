@@ -1,0 +1,5 @@
+interface:
+  display_name: "arena · 多方案评选"
+  short_description: "让多个候选方案在相同条件下接受评测，选出合适的基础并验证整合结果"
+policy:
+  allow_implicit_invocation: false

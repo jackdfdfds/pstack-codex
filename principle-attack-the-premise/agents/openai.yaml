@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-attack-the-premise · 检验前提"
+  short_description: "同一假设下的多次尝试都失败时，先直接检验这个共同前提"
+policy:
+  allow_implicit_invocation: false

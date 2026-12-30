@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-explain-the-number · 解释指标"
+  short_description: "说明指标测到了什么、受什么限制，排除错误测量造成的差异"
+policy:
+  allow_implicit_invocation: false

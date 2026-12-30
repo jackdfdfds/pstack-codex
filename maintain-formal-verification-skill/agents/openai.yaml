@@ -1,0 +1,5 @@
+interface:
+  display_name: "maintain-formal-verification-skill · 维护形式化验证"
+  short_description: "核对代码变更与原有模型、证明及假设，重新验证并定位偏差"
+policy:
+  allow_implicit_invocation: false

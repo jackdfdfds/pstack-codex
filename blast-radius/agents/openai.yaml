@@ -1,0 +1,5 @@
+interface:
+  display_name: "blast-radius · 改动影响分析"
+  short_description: "用实际调用和运行结果验证小改动会影响哪些使用方与隐含约定"
+policy:
+  allow_implicit_invocation: false

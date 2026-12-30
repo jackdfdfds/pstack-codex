@@ -1,0 +1,11 @@
+# Local pstack settings, secrets and run artifacts
+/setup-pstack/preferences.json
+.env
+.env.*
+.audit/
+decisions.tsv
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+Thumbs.db

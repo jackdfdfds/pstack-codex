@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-separate-before-serializing-shared-state · 隔离共享写入"
+  short_description: "并行工作先隔离可写目标，只为真正需要共享的不变量串行化"
+policy:
+  allow_implicit_invocation: false

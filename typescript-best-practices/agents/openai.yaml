@@ -1,0 +1,5 @@
+interface:
+  display_name: "typescript-best-practices · TypeScript 设计"
+  short_description: "检查 TypeScript 的类型边界、推断与复用方式，减少非法状态"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "interrogate · 实证代码审查"
+  short_description: "对改动做独立审查，复跑并合并能证明的问题，只交付审查结果"
+policy:
+  allow_implicit_invocation: false

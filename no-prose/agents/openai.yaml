@@ -1,0 +1,5 @@
+interface:
+  display_name: "no-prose · 精简智能体文档"
+  short_description: "找出规则文件中可以自动检查的要求，通过对照测试判断哪些文字有用"
+policy:
+  allow_implicit_invocation: false

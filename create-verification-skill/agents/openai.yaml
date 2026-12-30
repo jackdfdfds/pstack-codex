@@ -1,0 +1,5 @@
+interface:
+  display_name: "create-verification-skill · 创建验证技能"
+  short_description: "为当前项目建立可运行的验证技能，记录启动、操作、验收和清理方法"
+policy:
+  allow_implicit_invocation: false

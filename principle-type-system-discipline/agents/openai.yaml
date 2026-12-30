@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-type-system-discipline · 类型约束"
+  short_description: "pstack · 使用明确的类型和边界解析，让不合法的状态难以表达"
+policy:
+  allow_implicit_invocation: false

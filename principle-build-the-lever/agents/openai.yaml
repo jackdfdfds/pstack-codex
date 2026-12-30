@@ -1,0 +1,5 @@
+interface:
+  display_name: "principle-build-the-lever · 构建可重跑工具"
+  short_description: "把重复改动或核对步骤做成可重跑的工具，让他人也能复核结果"
+policy:
+  allow_implicit_invocation: false
