@@ -2,6 +2,18 @@
 
 将 [Lauren Tan（@poteto）的 pstack](https://github.com/cursor/plugins/tree/af458a9b16b38f5777f6961c27cd628910380dfa/pstack) 适配到 Codex。保留上游 60 个技能的名称，增加 `$pstack` 中文入口。包含 22 套工作流程和 24 条工程原则，原则已计入这 60 个技能。
 
+## [中文使用手册](USAGE.md)
+
+第一次使用可从[三步实操](USAGE.md#第一次实操)开始，用两行样本练习复算、修复和复核。每个技能都有一条可直接发给 Codex 的指令和对应的验收方法。
+
+| 想做什么 | 直接打开 |
+| --- | --- |
+| 选对技能，学会提需求 | [场景速查](USAGE.md#场景速查) · [入口与设置](USAGE.md#入口与设置) · [表达需求与理解代码](USAGE.md#表达需求与理解代码) |
+| 比较设计，开发和验收 | [设计与协作](USAGE.md#设计与协作) · [开发与审查](USAGE.md#开发与审查) · [项目验证与状态图](USAGE.md#项目验证与状态图) |
+| 写文档，交接或复盘 | [写作与交接](USAGE.md#写作与交接) · [沉淀工作方法](USAGE.md#沉淀工作方法) |
+| 查完整用法 | [按名称直达示例](USAGE.md#按名称查用法) · [24 条工程原则](USAGE.md#全部工程原则) · [22 套工作流程](USAGE.md#全部工作流程) |
+| 照着案例练习，解决使用问题 | [5 组实战配方](USAGE.md#实战配方) · [随附脚本](USAGE.md#随附脚本) · [常见问题](USAGE.md#常见问题) |
+
 ## 快速使用
 
 安装后，在 Codex 对话中输入 `$` 选择技能。也可以直接说“用土豆姐模式”并描述要完成的工作。
@@ -21,11 +33,11 @@ $poteto-mode 导入空文件时程序崩溃。请先复现，再修复，并用�
 | 比较方案 | `$arena 用同一份输入比较两种缓存方案。` |
 | 并行核查 | `$swarm 分模块检查回归测试，给出一份合并后的报告。` |
 
-更多示例见[中文任务示例](poteto-help/references/recipes.md)。[技能索引](poteto-help/SKILL.md)和[工作流程与工程原则](poteto-mode/SKILL.md)列出了可直接读取的文件。
+更多用法见[中文指令示例](poteto-help/references/recipes.md)。想核对具体执行规则，查看[技能索引](poteto-help/SKILL.md)和[主流程定义](poteto-mode/SKILL.md)。
 
 ## 安装
 
-把整个仓库放在 Codex 的用户技能目录下，保留技能之间的相对路径。已安装的用户无需重复克隆。私有仓库需要先在 Git 中登录有读取权限的 GitHub 账号。
+把整个仓库放在 Codex 的用户技能目录下，保留技能之间的相对路径。已安装的用户无需重复克隆。这是公开仓库，也可以[下载 ZIP](https://github.com/jackdfdfds/pstack-codex/archive/refs/heads/main.zip)。
 
 ### Windows PowerShell
 
